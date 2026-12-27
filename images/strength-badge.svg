@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157.5" height="28" role="img" aria-label="STRENGTH: 3X/WEEK">
+  <title>STRENGTH: 3X/WEEK</title>
+  <g shape-rendering="crispEdges">
+    <rect width="79.2" height="28" fill="#555"/>
+    <rect x="79.2" width="78.3" height="28" fill="#E65100"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="396" y="175">STRENGTH</text>
+    <text transform="scale(.1)" x="1183.5" y="175" font-weight="bold">3X/WEEK</text>
+  </g>
+</svg>

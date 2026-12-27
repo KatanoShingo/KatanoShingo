@@ -5,7 +5,7 @@ Welcome to my GitHub profile!
 
 趣味は**週3回ジム**。増量期間中に、体重は **65kg → 80kg（+15kg）** まで伸ばしました。
 
-![Strength training](https://img.shields.io/badge/Strength-3x%2Fweek-E65100?style=for-the-badge)
+![Strength training](./images/strength-badge.svg)
 
 > 💡 **Note:** 実際の開発実績や主要なプロジェクトの多くは、業務要件などにより**プライベートリポジトリ**にて管理・運用しています。こちらで公開しているものは、個人開発やオープンソース活動、および参加したプロジェクトの一部となります。
 
@@ -50,7 +50,7 @@ Welcome to my GitHub profile!
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![HLSL](https://img.shields.io/badge/HLSL-4052bf?style=for-the-badge)
+![HLSL](./images/hlsl-badge.svg)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
